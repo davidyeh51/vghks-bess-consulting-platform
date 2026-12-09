@@ -177,7 +177,7 @@ SLIDES_HTML = r"""
       </div>
     </div>
     <div class="cover-foot">
-      <span>CONFIDENTIAL · ACMEPOINT ENERGY SERVICES (6692.TW)</span>
+      <span>PUBLIC BRIEFING · ACMEPOINT ENERGY SERVICES (6692.TW)</span>
       <span>McKinsey Zero-Noise Consulting Format · 12 Exhibits</span>
     </div>
   </div>
