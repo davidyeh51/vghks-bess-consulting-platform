@@ -315,21 +315,22 @@ tbody tr:hover{background:var(--acme-sky)}
     <nav aria-label="主要導覽">
       <button class="tab" id="tab-slides" aria-current="page" onclick="switchView('slides')">顧問簡報（12 頁 SVG）</button>
       <button class="tab" id="tab-map" onclick="switchView('map')">案場地圖與配置</button>
-      <button class="tab" id="tab-revisions" onclick="switchView('revisions')">15 大條款修正對照</button>
+      <button class="tab" id="tab-committee" onclick="switchView('committee')">評審委員分析（9 位）</button>
+      <button class="tab" id="tab-revisions" onclick="switchView('revisions')">條款修正對照</button>
       <button class="tab" id="tab-letter" onclick="switchView('letter')">釋疑公文函稿</button>
       <button class="tab" id="tab-calc" onclick="switchView('calc')">81.70% 收益試算</button>
     </nav>
     <div class="user-bar">
-      <span class="hdr-chip"><i class="hdr-dot"></i>4.38 億 ｜ 黃金出價 81.70%</span>
-      <a class="hdr-btn" href="./vghks_bess_zero_noise_consulting.pptx" download>下載 PPTX</a>
+      <span class="hdr-chip"><i class="hdr-dot"></i>正式公告 4.534 億 ｜ 116/01/07 截標</span>
+      <a class="hdr-btn" href="./vghks_bess_director_dd_report.xlsx" download>下載總監 DD Excel</a>
     </div>
   </div>
 </header>
 
 <div class="notice-bar">
   <div class="notice-inner">
-    <div><span class="notice-tag">BIDDING BRIEF</span>高雄榮民總醫院「表後儲能系統建置及節能技術服務」（高雄市左營區大中一路 386 號 · 電號 11-44-7700-10-9 · 契約容量 8,300 kW）</div>
-    <div>鍵盤 <kbd>←</kbd> <kbd>→</kbd> 切換簡報頁 ｜ 風格對齊 ACMEPOINT × McKinsey</div>
+    <div><span class="notice-tag">115/12/08 正式公告</span>預算 4.534 億（20年 7.557 億）｜備援修正為 <b>8,300 kW × 30 分鐘</b>｜停車格加給上限 +3%｜⚠ <b>紅燈：PCC公告押標金 400 萬 vs 投標須知免收（須於 12/16 前釋疑）</b></div>
+    <div>開標：116/01/08 08:30（門診大樓5F工務室）</div>
   </div>
 </div>
 
@@ -1725,6 +1726,101 @@ tbody tr:hover{background:var(--acme-sky)}
     </div>
   </div>
 
+  <!-- ==================== VIEW 6: EVALUATION COMMITTEE (9 MEMBERS) ==================== -->
+  <div id="view-committee" hidden>
+    <div class="exhibit">EVALUATION COMMITTEE INTELLIGENCE · WEB.PCC.GOV.TW PUBLIC LIST</div>
+    <h1 class="title">採購評選委員會委員名單、網路專長檢索與簡報攻防策略（共 9 位）</h1>
+    <p class="sub">資料來源：政府電子採購網公開委員名單（傳輸時間 115/12/07 11:08:34，共 4 位外聘專家學者 ＋ 5 位高雄榮總內派主管），結合公開網路專長檢索，制定針對性簡報與服務建議書策略。</p>
+
+    <div class="kpis">
+      <div class="kpi"><strong>9 位委員</strong><span>4 外聘專家學者 ＋ 5 院內主管</span></div>
+      <div class="kpi"><strong>序位法決標</strong><span>平均總評分 ≥70 分、序位和最低奪標</span></div>
+      <div class="kpi"><strong>15 分鐘簡報</strong><span>統問統答 10 分鐘｜答詢上限 2 人</span></div>
+      <div class="kpi"><strong>1 式 15 份</strong><span>服務建議書｜116/01/07 17:00 截標</span></div>
+    </div>
+
+    <div class="tw">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:48px">項次</th>
+            <th style="width:86px">委員姓名</th>
+            <th style="width:94px">身分屬性</th>
+            <th style="width:155px">現職 / 職業與官方學經歷</th>
+            <th style="width:27%">網路檢索專長與主要經歷</th>
+            <th style="width:19%">本案最關注焦點</th>
+            <th>進能服簡報與建議書攻防策略</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>01</b></td><td><b>王欽戊</b></td><td><span class="sev sev-低">外聘專家</span></td>
+            <td><b>已退休</b>（前中正大學光機電所教授）<br><small>美密蘇里大學羅拉分校電機博士</small></td>
+            <td>新世代太陽能電池與模組、光機電整合、再生能源與儲能複合電力模組；曾任義守大學電子系教授、經濟部 SBIR 電子主審、工程會光電標案評委。</td>
+            <td>再生能源/儲能整合效率（AC-AC RTE ≥ 85%）、電氣保護協調與設備可靠度。</td>
+            <td class="rev-text">端出精細 AC-AC 損耗拆解表與保護協調計算書，呈現進能服光儲整合實績。</td>
+          </tr>
+          <tr>
+            <td><b>02</b></td><td><b>陳宇宏</b></td><td><span class="sev sev-低">外聘專家</span></td>
+            <td><b>已退休</b><br><small>成功大學電機研究所碩士（註：另有同名高市消防局退休專委，背景不同須留意勿混淆）</small></td>
+            <td>官方登載為成大電機碩士退休專家（高壓配電/電力系統審查）；公開資料另見同名高雄市消防局火災預防科退休技正/專門委員（消防法規與防災）。</td>
+            <td>22.8kV/11.4kV 總 1 變電站併聯、32R 防逆送保護與儲能消防指引合規。</td>
+            <td class="rev-text">依 06-3 原圖繪製精準單線圖與保護動作時序，並附內政部 114/11/03 消防指引逐條檢核表。</td>
+          </tr>
+          <tr>
+            <td><b>03</b></td><td><b>郭俊賢</b></td><td><span class="sev sev-低">外聘專家</span></td>
+            <td><b>國立高雄科技大學教授</b>（副校長／模具系）<br><small>美南加州大學 USC 航空與機械博士</small></td>
+            <td>熱質傳學、計算流體力學（CFD）、燃料電池與氫能系統、微燃燒、熱流學；現任高科大副校長，曾任研發長與永續長，深耕綠能與永續治理。</td>
+            <td>高雄高溫下液冷散熱效能、熱失控排煙通風流場（CFD 視角）與 CSR（5分）。</td>
+            <td class="rev-text">強化液冷溫控曲線、防爆排風流場安全說明，並展現進能服（6692）上市 CSR 與減碳貢獻。</td>
+          </tr>
+          <tr>
+            <td><b>04</b></td><td><b>黃國良</b></td><td><span class="sev sev-低">外聘專家</span></td>
+            <td><b>已退休</b>（前高科大金融系主任／文藻研發長）<br><small>國立中山大學企業管理博士</small></td>
+            <td>財務管理、財務預測分析、公司治理、創業與 NPO 管理；博士論文探討地方建設環境紛爭處理；長期擔任經發局採購評選委員。</td>
+            <td>12/20 年無保底 ESCO 財務永續性、81.70% 分成合理性與透明對帳機制。</td>
+            <td class="rev-text">出示 6692 財報穩健指標、12 年現金流壓力測試與標檢局檢定電錶透明結算流程。</td>
+          </tr>
+          <tr>
+            <td><b>05</b></td><td><b>洪恭誠</b></td><td><span class="sev sev-高">機關內派</span></td>
+            <td><b>高雄榮總 行政副院長</b><br><small>國防醫學院醫學系／神經外科專科醫師</small></td>
+            <td>資深神經外科醫師，曾任國軍高雄總醫院左營分院院長；現任高榮行政副院長，統籌醫院高階營運、智慧醫療與醫療品質安全。</td>
+            <td>全院供電韌性（斷電維持 8,300kW × 30 分鐘）、施工零醫療干擾與院區安全。</td>
+            <td class="rev-text">主打「守護醫學中心供電零風險」，強調夜間/假日低噪音吊裝與醫療動線零干擾。</td>
+          </tr>
+          <tr>
+            <td><b>06</b></td><td><b>黃鴻基</b></td><td><span class="sev sev-高">機關內派</span></td>
+            <td><b>高雄榮總 主任秘書</b><br><small>曾任高榮政風室主任、退輔會副處長</small></td>
+            <td>長期深耕醫院行政管理與政風廉能體系，對政府採購法遵、履約稽核、資安國安規定（05-2 特別聲明）與廠商誠信紀錄要求極嚴。</td>
+            <td>採購法規合規、全非陸製資通訊與派駐人員忠誠查核、無違約不良紀錄。</td>
+            <td class="rev-text">建議書專章檢附「非陸製 BOM 清冊＋資安計畫＋進場人員查核 SOP＋零違約證明」。</td>
+          </tr>
+          <tr>
+            <td><b>07</b></td><td><b>潘麗馡</b></td><td><span class="sev sev-高">機關內派</span></td>
+            <td><b>高雄榮總 總務室主任</b><br><small>長榮大學醫管碩士／高科大財金背景</small></td>
+            <td>曾任高榮醫務企管部副主任、樹德科大金融系兼任助理教授，參與健康照護大樓等重大建設；現主管總務、空間停車與行政財務協調。</td>
+            <td>既有停車格保留方案（總務室直管停車！）、每月收益核帳透明度與院區交通管理。</td>
+            <td class="rev-text">具體呈現停車格衝擊評估與優化配置、清晰月度電費對帳報表範本與工地交通維護計畫。</td>
+          </tr>
+          <tr>
+            <td><b>08</b></td><td><b>余命宗</b></td><td><span class="sev sev-高">機關內派</span></td>
+            <td><b>高雄榮總 工務室主任</b><br><small>本案主辦單位主管（曾任公用組長／廉政楷模）</small></td>
+            <td>高榮機電、空調、高低壓配電、節能減碳與關鍵設施維運核心專家；對總 1/總 2 變電站、污水處理場與 19 個月用電負載瞭若指掌。</td>
+            <td>總 1 變電站 11.4kV 實務引接、污水場營運無干擾、愛河防洪與 2 小時維運 SLA。</td>
+            <td class="rev-text">精準引用 06-3 技術文件（TR1/TR2 12,500kVA、總 2 發電機 3,900kW、九番埤洪水位）與高雄在地 2 小時搶修駐點！</td>
+          </tr>
+          <tr>
+            <td><b>09</b></td><td><b>梁興禮</b></td><td><span class="sev sev-高">機關內派</span></td>
+            <td><b>高雄榮總 副主任／醫師科主任</b><br><small>心臟內科主治醫師／重症加護內科主任</small></td>
+            <td>專長重症醫學、加護病房（ICU）生命維持醫療、冠狀動脈心導管治療與心臟節律器置放，代表第一線重症臨床安全最高標準。</td>
+            <td>停電切換對 ICU / 心導管室零衝擊、熱失控煙霧絕不影響醫療大樓、演練安全。</td>
+            <td class="rev-text">明確區隔 BESS 供電普通迴路與既有緊急發電機/UPS 雙重防護，嚴守院區不點火實測承諾。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
   <footer class="foot">
     <span>ACMEPOINT 進金生能源服務股份有限公司（6692）｜高雄榮民總醫院表後儲能案（ENG-1150058）決策平台</span>
     <span>Design System aligned with ACMEPOINT × McKinsey Executive Standard</span>
@@ -1849,7 +1945,7 @@ let fullMap = null;
 let slideMap = null;
 
 function switchView(name) {
-  ['slides','map','revisions','letter','calc'].forEach(v => {
+  ['slides','map','committee','revisions','letter','calc'].forEach(v => {
     document.getElementById('view-' + v).hidden = (v !== name);
     const btn = document.getElementById('tab-' + v);
     if (v === name) btn.setAttribute('aria-current', 'page');
